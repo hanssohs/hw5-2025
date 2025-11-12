@@ -10,6 +10,7 @@ window.addEventListener("load", function() {
 	
 	// Initialize volume display
 	document.querySelector("#volume").innerHTML = video.volume * 100 + "%";
+	console.log("Volume initialized to: " + video.volume * 100 + "%");
 });
 
 // Play Button
